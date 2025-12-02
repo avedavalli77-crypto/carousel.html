@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Image Slider</title>
+        <style>
+
+            .myslide {
+                display: block;
+                width: 300px;
+                height: 300px;
+            }
+            </style>
+
+            </head>
+            <body>
+                <section>
+                    <img class="mySlides"
+            src="https://png.pngtree.com/png-vector/20240317/ourmid/pngtree-beautiful-cute-cartoon-girl-on-transparent-generated-ai-png-image_11978114.png">        
+            <img class="mySlides"
+            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRdpfWB1_uRgRl7em4754u3CKzZ3BUHBEBeug&s">
+            <img class="mySlides"
+            src="https://www.shutterstock.com/shutterstock/photos/1344660341/display_1500/stock-vector-beautiful-cute-drawings-set-seamless-pattern-endless-repeating-texture-background-vector-1344660341.jpg">
+            <img class="mySlides"
+            src="https://wallpapers.com/images/featured/pretty-cute-phone-mp601y9b6psnovqx.jpg">
+            <img class="mySlides"
+            src="https://thumbs.dreamstime.com/b/hand-drawn-beautiful-cute-cartoon-girl-lipss-background-inscription-power-crown-believe-yourself-vector-illustration-144666812.jpg">
+            </section>
+            <script>
+        var myIndex =0
+        carousel();
+
+        function carousel() {
+            var i;
+            var x = 
+            document.getElementsByClassName("mySlides");
+        
+for (i = 0; i < x.length; i++) {
+    x[i].style.display = "none";
+}
+myIndex++;
+if(myIndex > x.length) {
+myIndex = 1 }
+   x[myIndex - 1].style.display = "block";
+   setTimeout(carousel, 3000);
+   //Change image every 3 seconds
+} 
+</script>
+</body>
+</html>       
